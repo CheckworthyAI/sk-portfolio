@@ -1,0 +1,28 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #111111; }
+      .fg { fill: #f8f5ef; }
+      .ring { stroke: #d6b07a; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #f8f5ef; }
+      .fg { fill: #111111; }
+      .ring { stroke: #8b6b3f; }
+    }
+  </style>
+  <rect class="bg" x="8" y="8" width="164" height="164" rx="36" />
+  <rect class="ring" x="17" y="17" width="146" height="146" rx="27" stroke-width="2.5" />
+  <text
+    x="90"
+    y="110"
+    text-anchor="middle"
+    class="fg"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="64"
+    font-weight="700"
+    letter-spacing="-4"
+  >
+    SK
+  </text>
+</svg>
