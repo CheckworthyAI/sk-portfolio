@@ -26,7 +26,8 @@ export function StringCursor() {
     // The head of the string eases toward the target for a whippy feel.
     const head: Point = { ...target }
     // Trail of recent positions — this is the visible string.
-    const TRAIL_LENGTH = 18
+    const TRAIL_LENGTH = 10
+    const MAX_HEAD_DISTANCE = 28
     const trail: Point[] = Array.from({ length: TRAIL_LENGTH }, () => ({ ...head }))
 
     let started = false
@@ -61,16 +62,26 @@ export function StringCursor() {
     }
 
     const tick = () => {
+      const dx = target.x - head.x
+      const dy = target.y - head.y
+      const distance = Math.hypot(dx, dy)
+
+      if (distance > MAX_HEAD_DISTANCE) {
+        const ratio = (distance - MAX_HEAD_DISTANCE) / distance
+        head.x += dx * ratio
+        head.y += dy * ratio
+      }
+
       // Ease the head toward the mouse.
-      head.x += (target.x - head.x) * 0.35
-      head.y += (target.y - head.y) * 0.35
+      head.x += (target.x - head.x) * 0.45
+      head.y += (target.y - head.y) * 0.45
 
       // Each node chases the one ahead of it, creating the elastic string.
       trail[0].x = head.x
       trail[0].y = head.y
       for (let i = 1; i < trail.length; i++) {
-        trail[i].x += (trail[i - 1].x - trail[i].x) * 0.55
-        trail[i].y += (trail[i - 1].y - trail[i].y) * 0.55
+        trail[i].x += (trail[i - 1].x - trail[i].x) * 0.7
+        trail[i].y += (trail[i - 1].y - trail[i].y) * 0.7
       }
 
       path.setAttribute("d", buildPath(trail))
@@ -96,9 +107,10 @@ export function StringCursor() {
         d=""
         fill="none"
         stroke="currentColor"
-        strokeWidth={2}
+        strokeWidth={1.5}
         strokeLinecap="round"
         strokeLinejoin="round"
+        vectorEffect="non-scaling-stroke"
       />
     </svg>
   )

@@ -54,11 +54,11 @@ export const latest: Experience[] = [
     href: "https://agent-market-seven.vercel.app/dashboard/agent-aim",
     roles: [
       {
-        title: "Co-founder & CEO",
+        title: "Co-founder",
         start: "Dec 2025",
         end: "May 2026",
         description:
-          "Built Aimploy as a career network platform and grew it to 130 users within the first month. Shipped an AI agent that helps people discover job opportunities, connect with others, and receive structured recommendations from embedded resumes and job posts using RAG and LLM workflows.",
+          "Founded and built an AI-powered career networking platform, onboarding 130+ users within the first month. Developed and deployed an AI agent that automates job discovery, networking, and personalized career recommendations. Implemented RAG pipelines to embed resumes and job postings, enabling LLM-powered structured recommendations with improved relevance. Integrated multiple AI workflows and continuously refined product features based on user feedback and usage patterns while supporting users throughout platform rollout.",
       },
     ],
   },
@@ -67,11 +67,24 @@ export const latest: Experience[] = [
     short: "SA",
     roles: [
       {
-        title: "Product Manager",
-        start: "Jul 2025",
+        title: "Software Engineer & Product Manager",
+        start: "July 2025",
         end: "Nov 2025",
         description:
-          "Led development of Scout, a GTM AI agent that tracks signals and helps outreach teams scale. Drove ICP alignment by turning customer feedback into product improvements while working across product, engineering, and design in a fast-moving team.",
+          "Led development of Scout, a GTM AI agent that automates prospect research and sales signal tracking for outreach teams. Gathered customer feedback, identified operational pain points, and translated insights into product improvements and automation features. Worked closely with engineering, design, and business teams to configure, test, and launch AI-powered capabilities. Helped streamline internal workflows through AI-driven automation and iterative product enhancements while documenting feature requirements and collaborating on implementation strategies to improve adoption.",
+      },
+    ],
+  },
+  {
+    company: "Scale Growth AI",
+    short: "SG",
+    roles: [
+      {
+        title: "Product Led Growth",
+        start: "April 2025",
+        end: "June 2025",
+        description:
+          "Designed website for GTM agent. Contributed to product UX by co-designing a dashboard for the product, focusing on short term gains. Designed and maintained the company website and co-designed a product dashboard to improve customer experience. Created sales documentation and implementation guides that aligned customer pain points with product capabilities. Collected user feedback, identified usability issues, and collaborated with product and engineering teams to improve workflows while supporting product rollout by testing features and recommending usability improvements.",
       },
     ],
   },
@@ -82,28 +95,15 @@ export const latest: Experience[] = [
       {
         title: "Founder",
         start: "May 2024",
-        end: "Jul 2025",
+        end: "April 2025",
         description:
-          "Built real-time LLM and agent evaluation workflows focused on factuality, reliability, and regression testing. Defined product requirements for scalable eval pipelines and led product direction, team operations, and early-stage execution for a 9-person team tackling misinformation and ungrounded outputs.",
+          "Built AI evaluation workflows to measure LLM factuality, reliability, and regression performance for production AI systems. Designed scalable evaluation pipelines and automation processes for testing AI applications. Led a 9-member cross-functional team, coordinating product planning, implementation, and execution. Identified workflow inefficiencies and developed AI-assisted solutions that improved evaluation consistency and operational efficiency while working closely with stakeholders to prioritize features, document requirements, and iterate based on real-world feedback.",
       },
     ],
   },
 ]
 
 export const earlier: Experience[] = [
-  {
-    company: "Scale Growth AI",
-    short: "SG",
-    roles: [
-      {
-        title: "Product Led Growth Intern",
-        start: "Apr 2025",
-        end: "Jun 2025",
-        description:
-          "Designed the website for a GTM agent and co-designed a product dashboard focused on short-term gains. Drafted a sales playbook connecting customer pain points to features and worked directly with users to gather feedback and improve usability.",
-      },
-    ],
-  },
   {
     company: "Florida Atlantic University",
     short: "FAU",
@@ -113,7 +113,7 @@ export const earlier: Experience[] = [
         start: "Aug 2023",
         end: "Dec 2024",
         description:
-          "Mentored undergraduate students in Python programming, electronics, and computer logic design. Evaluated assignments and supported professors across research and course work.",
+          "Mentored undergraduate students in Python programming, electronics, computer logic design, and introductory AI programming concepts. Created instructional materials, documented technical concepts, and guided students in applying Python to AI and automation-related assignments. Evaluated assignments, provided technical support during labs, and assisted faculty with research, coursework, and AI-related programming activities.",
       },
     ],
   },
@@ -123,10 +123,10 @@ export const earlier: Experience[] = [
     roles: [
       {
         title: "Systems Engineer",
-        start: "Mar 2022",
+        start: "March 2022",
         end: "May 2023",
         description:
-          "Trained in Python and Salesforce administration and development, then worked across projects building Lightning applications. Led teams building software applications on the Salesforce platform.",
+          "Trained in Python, Salesforce administration, and development, then worked across projects building Lightning applications. Built and customized Salesforce Lightning applications while supporting enterprise software implementation projects. Configured Salesforce solutions, collaborated with cross-functional teams to deliver business applications, and assisted with system troubleshooting, user support, and process improvements.",
       },
     ],
   },
@@ -144,9 +144,6 @@ export const technologies: TechnologyGroup[] = [
       "Next.js",
       "Node.js",
       "REST APIs",
-      "Responsive UI",
-      "Dashboard Design",
-      "Website Architecture",
       "Vercel",
     ],
   },
@@ -171,16 +168,14 @@ export const technologies: TechnologyGroup[] = [
     items: [
       "Product Management",
       "GTM Strategy",
-      "ICP Alignment",
       "Customer Research",
       "UX Collaboration",
-      "Sales Playbooks",
       "Growth Experiments",
     ],
   },
   {
     title: "Tools And Platforms",
-    items: ["Git", "GitHub", "Salesforce", "Lightning Apps", "Figma", "Agent Workflows"],
+    items: ["Git", "GitHub", "n8n", "Figma", "Agent Workflows"],
   },
 ]
 
@@ -216,6 +211,7 @@ export const projects: Project[] = [
     year: "2025",
     title: "AI Employee",
     source: "Agentmail and Dedalus MCP workflows for AI employees",
+    href: "https://github.com/CheckworthyAI/AIMPLOY",
   },
   {
     year: "2025",
